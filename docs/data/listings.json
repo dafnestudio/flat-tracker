@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 43,
+   "found": 50,
    "shown": 8,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 112,
+   "found": 115,
    "shown": 0,
    "note": ""
   },
@@ -1242,8 +1242,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-11-28T23:39:43Z",
+ "last_attempt": "2026-11-29T15:33:29Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-11-28T23:39:43Z"
+ "updated": "2026-11-29T15:33:29Z"
 }
