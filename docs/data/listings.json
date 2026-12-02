@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 273,
+   "found": 264,
    "shown": 9,
    "note": ""
   },
@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 145,
+   "found": 146,
    "shown": 10,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 107,
+   "found": 108,
    "shown": 0,
    "note": ""
   },
@@ -140,7 +140,7 @@
    "name": "HousingAnywhere",
    "ok": true,
    "state": "ok",
-   "found": 5,
+   "found": 6,
    "shown": 0,
    "note": ""
   },
@@ -374,7 +374,7 @@
    "url": "https://ikwilhuren.nu/object/amsterdam-1095me-174-mary-van-der-sluisstraat-2beb47e89e033260abe37862f34a1e2c/",
    "address": "Mary van der Sluisstraat 174 1095ME Amsterdam",
    "city": "Amsterdam",
-   "m2": 65,
+   "m2": 66,
    "bedrooms": 1,
    "bedrooms_estimated": false,
    "postcode": "1095",
@@ -1245,8 +1245,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-02T02:28:42Z",
+ "last_attempt": "2026-12-02T10:56:01Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-02T02:28:42Z"
+ "updated": "2026-12-02T10:56:01Z"
 }
