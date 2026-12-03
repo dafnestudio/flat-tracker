@@ -52,8 +52,8 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 267,
-   "shown": 12,
+   "found": 260,
+   "shown": 11,
    "note": ""
   },
   {
@@ -69,14 +69,14 @@
    "ok": true,
    "state": "ok",
    "found": 50,
-   "shown": 9,
+   "shown": 10,
    "note": ""
   },
   {
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 23,
    "shown": 0,
    "note": ""
   },
@@ -224,6 +224,42 @@
   }
  ],
  "listings": [
+  {
+   "source": "VB&T",
+   "kind": "rent",
+   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-hammarbystraat-158",
+   "address": "Hammarbystraat 158, Amsterdam",
+   "city": "Amsterdam",
+   "m2": 79,
+   "bedrooms": 1,
+   "bedrooms_estimated": true,
+   "postcode": "1031",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1895,
+   "first_seen": "2026-12-03",
+   "failed_checks": 0,
+   "type_source": "Appartement | Appartement Hammarbystraat 158 Amsterdam Te Huur | vb&t Verhuurmakelaars | Hammarbystraat 158 | Appartement Soort bouw Bestaande bouw Bouwjaa",
+   "service_costs": 70,
+   "home_key": "rent:1031:hammarbystraat158",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1965,
+   "area": "Noord",
+   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
+   "favourite": false,
+   "rental_period": "Minimum 12 months",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Registration: ask",
+    "Bedrooms worked out from rooms",
+    "Includes €70 service costs"
+   ]
+  },
   {
    "source": "VB&T",
    "kind": "rent",
@@ -582,42 +618,6 @@
     "Check rental period",
     "Registration: ask",
     "Includes €85 service costs"
-   ]
-  },
-  {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1031hm-327-asterweg-1a37154beebd5f3c0c8c03c9099bce18/",
-   "address": "Asterweg 327 1031HM Amsterdam",
-   "city": "Amsterdam",
-   "m2": 59,
-   "bedrooms": 1,
-   "bedrooms_estimated": false,
-   "postcode": "1031",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1599,
-   "first_seen": "2026-11-27",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Asterweg 327, amsterdam | Te huur: Asterweg 327",
-   "service_costs": 110,
-   "home_key": "rent:1031:asterweg327",
-   "tab": "rent",
-   "type": "Apartment",
-   "price": 1709,
-   "area": "Noord",
-   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €110 service costs"
    ]
   },
   {
@@ -1353,8 +1353,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-02T15:06:02Z",
+ "last_attempt": "2026-12-03T07:19:57Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-02T15:06:02Z"
+ "updated": "2026-12-03T07:19:57Z"
 }
