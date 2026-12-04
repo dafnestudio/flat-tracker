@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 270,
+   "found": 274,
    "shown": 13,
    "note": ""
   },
@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 145,
+   "found": 146,
    "shown": 9,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 42,
+   "found": 49,
    "shown": 11,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 58,
+   "found": 57,
    "shown": 0,
    "note": ""
   },
@@ -1426,8 +1426,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-04T14:50:59Z",
+ "last_attempt": "2026-12-04T20:52:28Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-04T14:50:59Z"
+ "updated": "2026-12-04T20:52:28Z"
 }
