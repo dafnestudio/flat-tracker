@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 274,
+   "found": 270,
    "shown": 13,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 43,
+   "found": 47,
    "shown": 11,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 24,
+   "found": 23,
    "shown": 0,
    "note": ""
   },
@@ -1426,8 +1426,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-05T00:55:33Z",
+ "last_attempt": "2026-12-05T15:38:20Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-05T00:55:33Z"
+ "updated": "2026-12-05T15:38:20Z"
 }
