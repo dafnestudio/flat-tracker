@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 23,
+   "found": 22,
    "shown": 0,
    "note": ""
   },
@@ -1426,8 +1426,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-05T15:38:20Z",
+ "last_attempt": "2026-12-05T20:31:43Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-05T15:38:20Z"
+ "updated": "2026-12-05T20:31:43Z"
 }
