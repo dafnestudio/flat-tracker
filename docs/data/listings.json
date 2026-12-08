@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 47,
+   "found": 45,
    "shown": 9,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 20,
+   "found": 21,
    "shown": 0,
    "note": ""
   },
@@ -1321,8 +1321,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-08T18:25:40Z",
+ "last_attempt": "2026-12-08T23:35:23Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-08T18:25:40Z"
+ "updated": "2026-12-08T23:35:23Z"
 }
