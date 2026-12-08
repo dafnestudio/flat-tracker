@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 270,
+   "found": 277,
    "shown": 13,
    "note": ""
   },
@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 146,
+   "found": 145,
    "shown": 9,
    "note": ""
   },
@@ -69,14 +69,14 @@
    "ok": true,
    "state": "ok",
    "found": 43,
-   "shown": 11,
+   "shown": 9,
    "note": ""
   },
   {
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 23,
+   "found": 19,
    "shown": 0,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 57,
+   "found": 56,
    "shown": 0,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 108,
+   "found": 107,
    "shown": 0,
    "note": ""
   },
@@ -140,7 +140,7 @@
    "name": "HousingAnywhere",
    "ok": true,
    "state": "ok",
-   "found": 6,
+   "found": 7,
    "shown": 0,
    "note": ""
   },
@@ -224,6 +224,42 @@
   }
  ],
  "listings": [
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1022la-319-elzenhagensingel-caeaa72ccee659217dcb96e30206401e/",
+   "address": "Elzenhagensingel 319 1022LA Amsterdam",
+   "city": "Amsterdam",
+   "m2": 74,
+   "bedrooms": 2,
+   "bedrooms_estimated": false,
+   "postcode": "1022",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1915,
+   "first_seen": "2026-12-08",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Elzenhagensingel 319, amsterdam | Te huur: Elzenhagensingel 319 | n: A",
+   "service_costs": 55,
+   "home_key": "rent:1022:elzenhagensingel319",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1970,
+   "area": "Noord",
+   "neighbourhood": "Nieuwendammerham",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €55 service costs"
+   ]
+  },
   {
    "source": "ikwilhuren.nu (MVGM)",
    "kind": "rent",
@@ -477,42 +513,6 @@
    ]
   },
   {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1095me-170-mary-van-der-sluisstraat-a1160785b9804b5528277570ad10a05b/",
-   "address": "Mary van der Sluisstraat 170 1095ME Amsterdam",
-   "city": "Amsterdam",
-   "m2": 65,
-   "bedrooms": 1,
-   "bedrooms_estimated": false,
-   "postcode": "1095",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1828,
-   "first_seen": "2026-12-02",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Mary van der sluisstraat 170, amsterdam | Te huur: Mary van der Sluisstraat 170",
-   "service_costs": 75,
-   "home_key": "rent:1095:maryvandersluisstraat170",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1903,
-   "area": "Oost",
-   "neighbourhood": "Indische Buurt / Zeeburgereiland",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €75 service costs"
-   ]
-  },
-  {
    "source": "VB&T",
    "kind": "rent",
    "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-grasweg-3f1",
@@ -731,42 +731,6 @@
   {
    "source": "VB&T",
    "kind": "rent",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-vluchtladderstraat-52",
-   "address": "Vluchtladderstraat 52, Amsterdam",
-   "city": "Amsterdam",
-   "m2": 60,
-   "bedrooms": 2,
-   "bedrooms_estimated": true,
-   "postcode": "1019",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1550,
-   "first_seen": "2026-11-25",
-   "failed_checks": 0,
-   "type_source": "Appartement | Appartement Vluchtladderstraat 52 Amsterdam Te Huur | vb&t Verhuurmakelaars | Vluchtladderstraat 52 | Appartement Soort bouw Bestaande bouw Bouwjaa",
-   "service_costs": 91,
-   "home_key": "rent:1019:vluchtladderstraat52",
-   "tab": "rent",
-   "type": "Apartment",
-   "price": 1641,
-   "area": "Oost",
-   "neighbourhood": "Oostelijk Havengebied",
-   "favourite": false,
-   "rental_period": "Minimum 12 months",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Registration: ask",
-    "Bedrooms worked out from rooms",
-    "Includes €91 service costs"
-   ]
-  },
-  {
-   "source": "VB&T",
-   "kind": "rent",
    "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-grasweg-158",
    "address": "Grasweg 158, Amsterdam",
    "city": "Amsterdam",
@@ -889,22 +853,22 @@
    "end_date": null,
    "base_price": 1314,
    "first_seen": "2026-11-19",
-   "failed_checks": 1,
+   "failed_checks": 0,
    "type_source": "Cruquiusweg 102C3 Amsterdam te huur - Makelaardij Van der Linden | Cruquiusweg 102C3 | ad text: appartement",
-   "service_costs": 0,
+   "service_costs": 85,
    "home_key": "rent:1019:cruquiusweg102c3",
    "tab": "rent",
    "type": "Apartment",
-   "price": 1314,
+   "price": 1399,
    "area": "Oost",
    "neighbourhood": "Oostelijk Havengebied",
    "favourite": false,
-   "rental_period": "Not stated",
+   "rental_period": "Minimum 12 months",
    "fixed_term_months": null,
    "registration": "not stated",
    "tags": [
-    "Check rental period",
-    "Registration: ask"
+    "Registration: ask",
+    "Includes €85 service costs"
    ]
   },
   {
@@ -1141,42 +1105,6 @@
    "tags": [
     "Check rental period",
     "Registration: ask"
-   ]
-  },
-  {
-   "source": "VB&T",
-   "kind": "rent",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-489",
-   "address": "Ceramiquelaan 489, Amsterdam",
-   "city": "Amsterdam",
-   "m2": 84,
-   "bedrooms": 2,
-   "bedrooms_estimated": true,
-   "postcode": "1031",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1910,
-   "first_seen": "2026-11-13",
-   "failed_checks": 0,
-   "type_source": "Appartement | Appartement Ceramiquelaan 489 Amsterdam Te Huur | vb&t Verhuurmakelaars | Ceramiquelaan 489 | Appartement Soort bouw Bestaande bouw Bouwjaa",
-   "service_costs": 85,
-   "home_key": "rent:1031:ceramiquelaan489",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1995,
-   "area": "Noord",
-   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
-   "favourite": false,
-   "rental_period": "Minimum 12 months",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Registration: ask",
-    "Bedrooms worked out from rooms",
-    "Includes €85 service costs"
    ]
   },
   {
@@ -1426,8 +1354,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-07T00:11:16Z",
+ "last_attempt": "2026-12-08T02:02:07Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-07T00:11:16Z"
+ "updated": "2026-12-08T02:02:07Z"
 }
