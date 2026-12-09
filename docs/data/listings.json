@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 18,
    "shown": 0,
    "note": ""
   },
@@ -140,7 +140,7 @@
    "name": "HousingAnywhere",
    "ok": true,
    "state": "ok",
-   "found": 7,
+   "found": 8,
    "shown": 0,
    "note": ""
   },
@@ -1321,8 +1321,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-08T23:35:23Z",
+ "last_attempt": "2026-12-09T03:43:21Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-08T23:35:23Z"
+ "updated": "2026-12-09T03:43:21Z"
 }
