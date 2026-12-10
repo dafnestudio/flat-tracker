@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 272,
+   "found": 279,
    "shown": 13,
    "note": ""
   },
@@ -68,8 +68,8 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 48,
-   "shown": 13,
+   "found": 46,
+   "shown": 12,
    "note": ""
   },
   {
@@ -100,7 +100,7 @@
    "name": "123Wonen",
    "ok": true,
    "state": "ok",
-   "found": 50,
+   "found": 49,
    "shown": 0,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 112,
+   "found": 113,
    "shown": 0,
    "note": ""
   },
@@ -945,42 +945,6 @@
    ]
   },
   {
-   "source": "VB&T",
-   "kind": "rent",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-grasweg-158",
-   "address": "Grasweg 158, Amsterdam",
-   "city": "Amsterdam",
-   "m2": 74,
-   "bedrooms": 2,
-   "bedrooms_estimated": true,
-   "postcode": "1031",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1728,
-   "first_seen": "2026-11-23",
-   "failed_checks": 0,
-   "type_source": "Appartement | Appartement Grasweg 158 Amsterdam Te Huur | vb&t Verhuurmakelaars | Grasweg 158 | Appartement Soort bouw Bestaande bouw Bouwjaa",
-   "service_costs": 78,
-   "home_key": "rent:1031:grasweg158",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1806,
-   "area": "Noord",
-   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
-   "favourite": false,
-   "rental_period": "Minimum 12 months",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Registration: ask",
-    "Bedrooms worked out from rooms",
-    "Includes €78 service costs"
-   ]
-  },
-  {
    "source": "Van der Linden",
    "kind": "rent",
    "url": "https://www.vanderlinden.nl/huurwoning/Mortelstraat-42-Amsterdam/2580/",
@@ -1501,8 +1465,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-10T07:36:58Z",
+ "last_attempt": "2026-12-10T22:43:00Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-10T07:36:58Z"
+ "updated": "2026-12-10T22:43:00Z"
 }
