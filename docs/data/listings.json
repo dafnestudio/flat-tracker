@@ -50,11 +50,11 @@
  "sources": [
   {
    "name": "ikwilhuren.nu (MVGM)",
-   "ok": true,
-   "state": "ok",
-   "found": 275,
+   "ok": false,
+   "state": "failed",
+   "found": 0,
    "shown": 8,
-   "note": ""
+   "note": "Blocked: ikwilhuren.nu refused the request (HTTP 403)"
   },
   {
    "name": "Van der Linden",
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 42,
+   "found": 44,
    "shown": 13,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 15,
+   "found": 21,
    "shown": 0,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 115,
+   "found": 113,
    "shown": 0,
    "note": ""
   },
@@ -1284,8 +1284,8 @@
    "tab": "rent"
   }
  ],
- "last_attempt": "2026-12-12T05:53:49Z",
+ "last_attempt": "2026-12-12T09:30:08Z",
  "last_attempt_ok": true,
- "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-12T05:53:49Z"
+ "last_attempt_note": "11 of 12 sources worked. Failed: ikwilhuren.nu (MVGM). 4 email-alert sources are not set up yet.",
+ "updated": "2026-12-12T09:30:08Z"
 }
