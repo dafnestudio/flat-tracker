@@ -58,11 +58,11 @@
   },
   {
    "name": "Van der Linden",
-   "ok": true,
-   "state": "ok",
-   "found": 140,
+   "ok": false,
+   "state": "failed",
+   "found": 0,
    "shown": 8,
-   "note": ""
+   "note": "Blocked: robots.txt does not allow https://www.vanderlinden.nl/woning-huren/"
   },
   {
    "name": "VB&T",
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 16,
+   "found": 18,
    "shown": 0,
    "note": ""
   },
@@ -1251,8 +1251,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-13T04:29:10Z",
+ "last_attempt": "2026-12-13T07:32:45Z",
  "last_attempt_ok": true,
- "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-13T04:29:10Z"
+ "last_attempt_note": "11 of 12 sources worked. Failed: Van der Linden. 4 email-alert sources are not set up yet.",
+ "updated": "2026-12-13T07:32:45Z"
 }
