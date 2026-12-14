@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 40,
+   "found": 43,
    "shown": 12,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 18,
+   "found": 19,
    "shown": 0,
    "note": ""
   },
@@ -1251,8 +1251,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-14T03:47:36Z",
+ "last_attempt": "2026-12-14T07:50:36Z",
  "last_attempt_ok": true,
  "last_attempt_note": "12 of 12 sources worked. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-14T03:47:36Z"
+ "updated": "2026-12-14T07:50:36Z"
 }
