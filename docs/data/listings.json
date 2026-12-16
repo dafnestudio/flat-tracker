@@ -52,8 +52,8 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 267,
-   "shown": 9,
+   "found": 268,
+   "shown": 7,
    "note": ""
   },
   {
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 22,
+   "found": 21,
    "shown": 8,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 114,
+   "found": 113,
    "shown": 0,
    "note": ""
   },
@@ -507,42 +507,6 @@
   {
    "source": "ikwilhuren.nu (MVGM)",
    "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1043nz-289-b-radarweg-2bff90c49863988ea6a79d08ba6cbe62/",
-   "address": "Radarweg 289 B 1043NZ Amsterdam",
-   "city": "Amsterdam",
-   "m2": 65,
-   "bedrooms": 2,
-   "bedrooms_estimated": false,
-   "postcode": "1043",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1120,
-   "first_seen": "2026-12-16",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Radarweg 289 b, amsterdam | Te huur: Radarweg 289 B",
-   "service_costs": 80,
-   "home_key": "rent:1043:radarweg289b",
-   "tab": "rent",
-   "type": "Apartment",
-   "price": 1200,
-   "area": "Sloterdijk",
-   "neighbourhood": "Sloterdijk / Teleport",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €80 service costs"
-   ]
-  },
-  {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
    "url": "https://ikwilhuren.nu/object/amsterdam-1095ms-53-kees-broekmanstraat-e7bc92022978ad27f1a8051693b62e0e/",
    "address": "Kees Broekmanstraat 53 1095MS Amsterdam",
    "city": "Amsterdam",
@@ -574,42 +538,6 @@
     "Check rental period",
     "Registration: ask",
     "Includes €60 service costs"
-   ]
-  },
-  {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1095me-170-mary-van-der-sluisstraat-a1160785b9804b5528277570ad10a05b/",
-   "address": "Mary van der Sluisstraat 170 1095ME Amsterdam",
-   "city": "Amsterdam",
-   "m2": 65,
-   "bedrooms": 1,
-   "bedrooms_estimated": false,
-   "postcode": "1095",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1828,
-   "first_seen": "2026-12-15",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Mary van der sluisstraat 170, amsterdam | Te huur: Mary van der Sluisstraat 170",
-   "service_costs": 75,
-   "home_key": "rent:1095:maryvandersluisstraat170",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1903,
-   "area": "Oost",
-   "neighbourhood": "Indische Buurt / Zeeburgereiland",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €75 service costs"
    ]
   },
   {
@@ -1496,8 +1424,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-16T05:58:01Z",
+ "last_attempt": "2026-12-16T08:30:23Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-16T05:58:01Z"
+ "updated": "2026-12-16T08:30:23Z"
 }
