@@ -52,15 +52,15 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 268,
-   "shown": 7,
+   "found": 269,
+   "shown": 9,
    "note": ""
   },
   {
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 139,
+   "found": 137,
    "shown": 8,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 54,
+   "found": 53,
    "shown": 0,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 113,
+   "found": 112,
    "shown": 0,
    "note": ""
   },
@@ -502,6 +502,78 @@
    "tags": [
     "Registration: ask",
     "Includes €70 service costs"
+   ]
+  },
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1014ag-4-f6-molenwerf-ppl-225-65d7013dcb5bd296ed0aef9f74cf1d16/",
+   "address": "Molenwerf + PPL 225 4 F6 1014AG Amsterdam",
+   "city": "Amsterdam",
+   "m2": 61,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1014",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1795,
+   "first_seen": "2026-12-16",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Molenwerf + ppl 225 4 f6, amsterdam | Te huur: Molenwerf + PPL 225 4 F6",
+   "service_costs": 120,
+   "home_key": "rent:1014:molenwerfppl2254f6",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1915,
+   "area": "Sloterdijk",
+   "neighbourhood": "Sloterdijk",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €120 service costs"
+   ]
+  },
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1022la-319-elzenhagensingel-caeaa72ccee659217dcb96e30206401e/",
+   "address": "Elzenhagensingel 319 1022LA Amsterdam",
+   "city": "Amsterdam",
+   "m2": 74,
+   "bedrooms": 2,
+   "bedrooms_estimated": false,
+   "postcode": "1022",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1915,
+   "first_seen": "2026-12-16",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Elzenhagensingel 319, amsterdam | Te huur: Elzenhagensingel 319 | n: A",
+   "service_costs": 55,
+   "home_key": "rent:1022:elzenhagensingel319",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1970,
+   "area": "Noord",
+   "neighbourhood": "Nieuwendammerham",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €55 service costs"
    ]
   },
   {
@@ -1424,8 +1496,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-16T08:30:23Z",
+ "last_attempt": "2026-12-16T17:14:29Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-16T08:30:23Z"
+ "updated": "2026-12-16T17:14:29Z"
 }
