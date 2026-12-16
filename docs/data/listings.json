@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 42,
+   "found": 39,
    "shown": 11,
    "note": ""
   },
@@ -1496,8 +1496,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-16T17:14:29Z",
+ "last_attempt": "2026-12-16T21:05:18Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-16T17:14:29Z"
+ "updated": "2026-12-16T21:05:18Z"
 }
