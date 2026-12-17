@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 137,
+   "found": 138,
    "shown": 8,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 37,
+   "found": 43,
    "shown": 11,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 113,
+   "found": 112,
    "shown": 0,
    "note": ""
   },
@@ -1533,8 +1533,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-17T13:04:00Z",
+ "last_attempt": "2026-12-17T17:56:03Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-17T13:04:00Z"
+ "updated": "2026-12-17T17:56:03Z"
 }
