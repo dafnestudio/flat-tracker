@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 271,
+   "found": 267,
    "shown": 11,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 22,
    "shown": 7,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 112,
+   "found": 111,
    "shown": 0,
    "note": ""
   },
@@ -1533,8 +1533,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-17T22:01:28Z",
+ "last_attempt": "2026-12-18T12:45:11Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-17T22:01:28Z"
+ "updated": "2026-12-18T12:45:11Z"
 }
