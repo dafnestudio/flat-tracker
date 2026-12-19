@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 275,
+   "found": 272,
    "shown": 12,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 34,
+   "found": 36,
    "shown": 11,
    "note": ""
   },
@@ -76,8 +76,8 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 22,
-   "shown": 7,
+   "found": 21,
+   "shown": 9,
    "note": ""
   },
   {
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 110,
+   "found": 111,
    "shown": 0,
    "note": ""
   },
@@ -224,6 +224,76 @@
   }
  ],
  "listings": [
+  {
+   "source": "NMG Wonen",
+   "kind": "rent",
+   "url": "https://nmgwonen.nl/woning/amsterdam-plesostraat-265/",
+   "address": "Plesostraat 265 Amsterdam",
+   "city": "Amsterdam",
+   "m2": 65,
+   "bedrooms": 2,
+   "bedrooms_estimated": false,
+   "postcode": "1043",
+   "posted": null,
+   "title": "",
+   "type_text": "",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1710,
+   "first_seen": "2026-12-19",
+   "failed_checks": 0,
+   "type_source": "Amsterdam – Plesostraat 265 - nmgwonen.nl | Plesostraat 265 Amsterdam | ad text: huis",
+   "service_costs": 70,
+   "home_key": "rent:1043:plesostraat265",
+   "tab": "rent",
+   "type": "House",
+   "price": 1780,
+   "area": "Sloterdijk",
+   "neighbourhood": "Sloterdijk / Teleport",
+   "favourite": false,
+   "rental_period": "Indefinite",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Registration: ask",
+    "Includes €70 service costs"
+   ]
+  },
+  {
+   "source": "NMG Wonen",
+   "kind": "rent",
+   "url": "https://nmgwonen.nl/woning/amsterdam-grasweg-640-2/",
+   "address": "Grasweg 640 2, Amsterdam",
+   "city": "Amsterdam",
+   "m2": 56,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1031",
+   "posted": null,
+   "title": "",
+   "type_text": "",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1630,
+   "first_seen": "2026-12-19",
+   "failed_checks": 0,
+   "type_source": "Amsterdam – Grasweg 640 - nmgwonen.nl | Grasweg 640 Amsterdam | ad text: huis",
+   "service_costs": 80,
+   "home_key": "rent:1031:grasweg6402",
+   "tab": "rent",
+   "type": "House",
+   "price": 1710,
+   "area": "Noord",
+   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
+   "favourite": false,
+   "rental_period": "Minimum 12 months",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Registration: ask",
+    "Includes €80 service costs"
+   ]
+  },
   {
    "source": "Van der Linden",
    "kind": "rent",
@@ -1644,8 +1714,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-18T21:56:18Z",
+ "last_attempt": "2026-12-19T12:06:30Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-18T21:56:18Z"
+ "updated": "2026-12-19T12:06:30Z"
 }
