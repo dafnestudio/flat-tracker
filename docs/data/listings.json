@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 35,
+   "found": 37,
    "shown": 11,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 111,
+   "found": 114,
    "shown": 0,
    "note": ""
   },
@@ -1714,8 +1714,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-20T17:21:21Z",
+ "last_attempt": "2026-12-20T21:33:46Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-20T17:21:21Z"
+ "updated": "2026-12-20T21:33:46Z"
 }
