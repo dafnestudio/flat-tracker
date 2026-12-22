@@ -50,11 +50,11 @@
  "sources": [
   {
    "name": "ikwilhuren.nu (MVGM)",
-   "ok": true,
-   "state": "ok",
-   "found": 273,
+   "ok": false,
+   "state": "failed",
+   "found": 0,
    "shown": 3,
-   "note": ""
+   "note": "Blocked: ikwilhuren.nu refused the request (HTTP 403)"
   },
   {
    "name": "Van der Linden",
@@ -66,17 +66,17 @@
   },
   {
    "name": "VB&T",
-   "ok": true,
-   "state": "ok",
-   "found": 31,
+   "ok": false,
+   "state": "failed",
+   "found": 0,
    "shown": 10,
-   "note": ""
+   "note": "ReadTimeout: HTTPSConnectionPool(host='vbtverhuurmakelaars.nl', port=443): Read timed out. (read timeout=30)"
   },
   {
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 19,
+   "found": 23,
    "shown": 9,
    "note": ""
   },
@@ -241,7 +241,7 @@
    "end_date": null,
    "base_price": 1575,
    "first_seen": "2026-12-22",
-   "failed_checks": 1,
+   "failed_checks": 2,
    "type_source": "Appartement",
    "service_costs": 70,
    "home_key": "rent:1031:spadinalaan299",
@@ -383,13 +383,13 @@
    "end_date": null,
    "base_price": 1385,
    "first_seen": "2026-12-18",
-   "failed_checks": 1,
+   "failed_checks": 0,
    "type_source": "Lorriestraat 15 Amsterdam te huur - Makelaardij Van der Linden | Lorriestraat 15 | n. De inrichting, indeling en afwerking kunne | ad text: appartement",
-   "service_costs": 0,
+   "service_costs": 80,
    "home_key": "rent:1019:lorriestraat15",
    "tab": "rent",
    "type": "Apartment",
-   "price": 1385,
+   "price": 1465,
    "area": "Oost",
    "neighbourhood": "Oostelijk Havengebied",
    "favourite": false,
@@ -399,7 +399,8 @@
    "tags": [
     "Check rental period",
     "Registration: ask",
-    "Bedrooms worked out from rooms"
+    "Bedrooms worked out from rooms",
+    "Includes €80 service costs"
    ]
   },
   {
@@ -737,7 +738,7 @@
    "end_date": null,
    "base_price": 1762,
    "first_seen": "2026-12-11",
-   "failed_checks": 0,
+   "failed_checks": 1,
    "type_source": "Appartement | Appartement Eef Kamerbeekstraat 656 Amsterdam Te Huur | vb&t Verhuurmakelaars | Eef Kamerbeekstraat 656 | Appartement Soort bouw Bestaande bouw Bouwjaa",
    "service_costs": 89,
    "home_key": "rent:1095:eefkamerbeekstraat656",
@@ -1353,8 +1354,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-22T19:21:46Z",
+ "last_attempt": "2026-12-22T23:01:48Z",
  "last_attempt_ok": true,
- "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-22T19:21:46Z"
+ "last_attempt_note": "9 of 12 sources worked. Failed: ikwilhuren.nu (MVGM), VB&T, Heimstaden. 4 email-alert sources are not set up yet.",
+ "updated": "2026-12-22T23:01:48Z"
 }
