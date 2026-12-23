@@ -66,11 +66,11 @@
   },
   {
    "name": "VB&T",
-   "ok": false,
-   "state": "failed",
-   "found": 0,
-   "shown": 12,
-   "note": "ReadTimeout: HTTPSConnectionPool(host='vbtverhuurmakelaars.nl', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "state": "ok",
+   "found": 35,
+   "shown": 11,
+   "note": ""
   },
   {
    "name": "NMG Wonen",
@@ -241,7 +241,7 @@
    "end_date": null,
    "base_price": 1575,
    "first_seen": "2026-12-23",
-   "failed_checks": 1,
+   "failed_checks": 0,
    "type_source": "Appartement | Appartement Spadinalaan 287 Amsterdam Te Huur | vb&t Verhuurmakelaars | Spadinalaan 287 | Appartement Soort bouw Bestaande bouw Bouwjaa",
    "service_costs": 70,
    "home_key": "rent:1031:spadinalaan287",
@@ -277,7 +277,7 @@
    "end_date": null,
    "base_price": 1900,
    "first_seen": "2026-12-23",
-   "failed_checks": 1,
+   "failed_checks": 0,
    "type_source": "Appartement | Appartement Sausalitolaan 288 Amsterdam Te Huur | vb&t Verhuurmakelaars | Sausalitolaan 288 | Appartement Soort bouw Bestaande bouw Bouwjaa",
    "service_costs": 90,
    "home_key": "rent:1031:sausalitolaan288",
@@ -1120,42 +1120,6 @@
   {
    "source": "VB&T",
    "kind": "rent",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-spadinalaan-329",
-   "address": "Spadinalaan 329, Amsterdam",
-   "city": "Amsterdam",
-   "m2": 87,
-   "bedrooms": 2,
-   "bedrooms_estimated": true,
-   "postcode": "1031",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1895,
-   "first_seen": "2026-12-02",
-   "failed_checks": 0,
-   "type_source": "Appartement | Appartement Spadinalaan 329 Amsterdam Te Huur | vb&t Verhuurmakelaars | Spadinalaan 329 | Appartement Soort bouw Bestaande bouw Bouwjaa",
-   "service_costs": 70,
-   "home_key": "rent:1031:spadinalaan329",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1965,
-   "area": "Noord",
-   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
-   "favourite": false,
-   "rental_period": "Minimum 12 months",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Registration: ask",
-    "Bedrooms worked out from rooms",
-    "Includes €70 service costs"
-   ]
-  },
-  {
-   "source": "VB&T",
-   "kind": "rent",
    "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-grasweg-3f1",
    "address": "Grasweg 3 F1, Amsterdam",
    "city": "Amsterdam",
@@ -1534,8 +1498,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-23T19:00:25Z",
+ "last_attempt": "2026-12-23T22:53:44Z",
  "last_attempt_ok": true,
- "last_attempt_note": "10 of 12 sources worked. Failed: VB&T, Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-23T19:00:25Z"
+ "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
+ "updated": "2026-12-23T22:53:44Z"
 }
