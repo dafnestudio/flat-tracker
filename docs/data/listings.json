@@ -53,24 +53,24 @@
    "ok": true,
    "state": "ok",
    "found": 274,
-   "shown": 5,
+   "shown": 6,
    "note": ""
   },
   {
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 144,
+   "found": 145,
    "shown": 10,
    "note": ""
   },
   {
    "name": "VB&T",
-   "ok": true,
-   "state": "ok",
-   "found": 34,
+   "ok": false,
+   "state": "failed",
+   "found": 0,
    "shown": 12,
-   "note": ""
+   "note": "ReadTimeout: HTTPSConnectionPool(host='vbtverhuurmakelaars.nl', port=443): Read timed out. (read timeout=30)"
   },
   {
    "name": "NMG Wonen",
@@ -241,7 +241,7 @@
    "end_date": null,
    "base_price": 1575,
    "first_seen": "2026-12-23",
-   "failed_checks": 0,
+   "failed_checks": 1,
    "type_source": "Appartement | Appartement Spadinalaan 287 Amsterdam Te Huur | vb&t Verhuurmakelaars | Spadinalaan 287 | Appartement Soort bouw Bestaande bouw Bouwjaa",
    "service_costs": 70,
    "home_key": "rent:1031:spadinalaan287",
@@ -277,7 +277,7 @@
    "end_date": null,
    "base_price": 1900,
    "first_seen": "2026-12-23",
-   "failed_checks": 0,
+   "failed_checks": 1,
    "type_source": "Appartement | Appartement Sausalitolaan 288 Amsterdam Te Huur | vb&t Verhuurmakelaars | Sausalitolaan 288 | Appartement Soort bouw Bestaande bouw Bouwjaa",
    "service_costs": 90,
    "home_key": "rent:1031:sausalitolaan288",
@@ -366,6 +366,42 @@
     "Check rental period",
     "Registration: ask",
     "Includes €85 service costs"
+   ]
+  },
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1014ag-4-f6-molenwerf-ppl-225-65d7013dcb5bd296ed0aef9f74cf1d16/",
+   "address": "Molenwerf + PPL 225 4 F6 1014AG Amsterdam",
+   "city": "Amsterdam",
+   "m2": 61,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1014",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1795,
+   "first_seen": "2026-12-23",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Molenwerf + ppl 225 4 f6, amsterdam | Te huur: Molenwerf + PPL 225 4 F6",
+   "service_costs": 120,
+   "home_key": "rent:1014:molenwerfppl2254f6",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1915,
+   "area": "Sloterdijk",
+   "neighbourhood": "Sloterdijk",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €120 service costs"
    ]
   },
   {
@@ -1498,8 +1534,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-23T13:48:15Z",
+ "last_attempt": "2026-12-23T19:00:25Z",
  "last_attempt_ok": true,
- "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-23T13:48:15Z"
+ "last_attempt_note": "10 of 12 sources worked. Failed: VB&T, Heimstaden. 4 email-alert sources are not set up yet.",
+ "updated": "2026-12-23T19:00:25Z"
 }
