@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 274,
+   "found": 275,
    "shown": 6,
    "note": ""
   },
@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 145,
+   "found": 142,
    "shown": 10,
    "note": ""
   },
@@ -68,15 +68,15 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 35,
-   "shown": 11,
+   "found": 36,
+   "shown": 12,
    "note": ""
   },
   {
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 20,
+   "found": 19,
    "shown": 9,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 47,
+   "found": 45,
    "shown": 0,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 112,
+   "found": 111,
    "shown": 0,
    "note": ""
   },
@@ -224,6 +224,79 @@
   }
  ],
  "listings": [
+  {
+   "source": "VB&T",
+   "kind": "rent",
+   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-hammarbystraat-274",
+   "address": "Hammarbystraat 274, Amsterdam",
+   "city": "Amsterdam",
+   "m2": 67,
+   "bedrooms": 2,
+   "bedrooms_estimated": true,
+   "postcode": "1031",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1575,
+   "first_seen": "2026-12-24",
+   "failed_checks": 1,
+   "type_source": "Appartement",
+   "service_costs": 70,
+   "home_key": "rent:1031:hammarbystraat274",
+   "tab": "rent",
+   "type": "Apartment",
+   "price": 1645,
+   "area": "Noord",
+   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
+   "favourite": false,
+   "rental_period": "Minimum 12 months",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Registration: ask",
+    "Bedrooms worked out from rooms",
+    "Includes €70 service costs"
+   ]
+  },
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1031kp-11-bercylaan-d216b96744c1597af370af3714301d5d/",
+   "address": "Bercylaan 11 1031KP Amsterdam",
+   "city": "Amsterdam",
+   "m2": 88,
+   "bedrooms": 2,
+   "bedrooms_estimated": false,
+   "postcode": "1031",
+   "posted": null,
+   "title": "",
+   "type_text": "Eengezinswoning",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1199,
+   "first_seen": "2026-12-24",
+   "failed_checks": 0,
+   "type_source": "Eengezinswoning | MVGM - Te huur: Bercylaan 11, amsterdam | Te huur: Bercylaan 11",
+   "service_costs": 60,
+   "home_key": "rent:1031:bercylaan11",
+   "tab": "rent",
+   "type": "House",
+   "price": 1259,
+   "area": "Noord",
+   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Check carefully",
+    "Registration: ask",
+    "Includes €60 service costs"
+   ]
+  },
   {
    "source": "VB&T",
    "kind": "rent",
@@ -438,42 +511,6 @@
     "Registration: ask",
     "Bedrooms worked out from rooms",
     "Includes €70 service costs"
-   ]
-  },
-  {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1016xp-146-nieuwe-passeerdersstraat-bd305d65c40b3a9a3be816d3f1160494/",
-   "address": "Nieuwe Passeerdersstraat 146 1016XP Amsterdam",
-   "city": "Amsterdam",
-   "m2": 62,
-   "bedrooms": 1,
-   "bedrooms_estimated": false,
-   "postcode": "1016",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1320,
-   "first_seen": "2026-12-22",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Nieuwe passeerdersstraat 146, amsterdam | Te huur: Nieuwe Passeerdersstraat 146",
-   "service_costs": 95,
-   "home_key": "rent:1016:nieuwepasseerdersstraat146",
-   "tab": "rent",
-   "type": "Apartment",
-   "price": 1415,
-   "area": "Centrum",
-   "neighbourhood": "Jordaan / canal ring",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €95 service costs"
    ]
   },
   {
@@ -1498,8 +1535,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-23T22:53:44Z",
+ "last_attempt": "2026-12-24T13:53:08Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-23T22:53:44Z"
+ "updated": "2026-12-24T13:53:08Z"
 }
