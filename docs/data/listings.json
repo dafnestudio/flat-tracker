@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 20,
+   "found": 22,
    "shown": 9,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 45,
+   "found": 44,
    "shown": 0,
    "note": ""
   },
@@ -1467,8 +1467,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-24T18:45:25Z",
+ "last_attempt": "2026-12-24T22:50:24Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-24T18:45:25Z"
+ "updated": "2026-12-24T22:50:24Z"
 }
