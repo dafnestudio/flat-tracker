@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 38,
+   "found": 35,
    "shown": 11,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 19,
+   "found": 22,
    "shown": 9,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 113,
+   "found": 112,
    "shown": 0,
    "note": ""
   },
@@ -140,7 +140,7 @@
    "name": "HousingAnywhere",
    "ok": true,
    "state": "ok",
-   "found": 7,
+   "found": 8,
    "shown": 0,
    "note": ""
   },
@@ -1503,8 +1503,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-27T18:05:31Z",
+ "last_attempt": "2026-12-27T22:13:45Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-27T18:05:31Z"
+ "updated": "2026-12-27T22:13:45Z"
 }
