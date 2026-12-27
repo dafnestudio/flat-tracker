@@ -52,8 +52,8 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 266,
-   "shown": 6,
+   "found": 269,
+   "shown": 7,
    "note": ""
   },
   {
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 35,
+   "found": 38,
    "shown": 11,
    "note": ""
   },
@@ -224,6 +224,42 @@
   }
  ],
  "listings": [
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1019wn-116-r-j-h-fortuynplein-02a2ddfd15babe3b11d99995bc211e95/",
+   "address": "R.j.h. Fortuynplein 116 1019WN Amsterdam",
+   "city": "Amsterdam",
+   "m2": 85,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1019",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1943,
+   "first_seen": "2026-12-27",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: R.j.h. fortuynplein 116, amsterdam | Te huur: R.j.h. Fortuynplein 116 | Appartement Aantal kamers:",
+   "service_costs": 46,
+   "home_key": "rent:1019:rjhfortuynplein116",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1989,
+   "area": "Oost",
+   "neighbourhood": "Oostelijk Havengebied",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €46 service costs"
+   ]
+  },
   {
    "source": "ikwilhuren.nu (MVGM)",
    "kind": "rent",
@@ -1467,8 +1503,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-27T13:16:06Z",
+ "last_attempt": "2026-12-27T18:05:31Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-27T13:16:06Z"
+ "updated": "2026-12-27T18:05:31Z"
 }
