@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 22,
    "shown": 9,
    "note": ""
   },
@@ -1611,8 +1611,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-28T22:29:47Z",
+ "last_attempt": "2026-12-29T01:50:38Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-28T22:29:47Z"
+ "updated": "2026-12-29T01:50:38Z"
 }
