@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 138,
+   "found": 140,
    "shown": 9,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 36,
+   "found": 37,
    "shown": 11,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 22,
    "shown": 9,
    "note": ""
   },
@@ -100,7 +100,7 @@
    "name": "123Wonen",
    "ok": true,
    "state": "ok",
-   "found": 46,
+   "found": 47,
    "shown": 0,
    "note": ""
   },
@@ -1610,8 +1610,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-29T15:00:04Z",
+ "last_attempt": "2026-12-29T19:59:33Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-29T15:00:04Z"
+ "updated": "2026-12-29T19:59:33Z"
 }
