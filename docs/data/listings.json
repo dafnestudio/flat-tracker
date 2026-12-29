@@ -68,15 +68,15 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 37,
-   "shown": 11,
+   "found": 38,
+   "shown": 10,
    "note": ""
   },
   {
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 22,
+   "found": 21,
    "shown": 9,
    "note": ""
   },
@@ -116,7 +116,7 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 41,
+   "found": 40,
    "shown": 0,
    "note": ""
   },
@@ -1192,42 +1192,6 @@
   {
    "source": "VB&T",
    "kind": "rent",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-565",
-   "address": "Ceramiquelaan 565, Amsterdam",
-   "city": "Amsterdam",
-   "m2": 58,
-   "bedrooms": 1,
-   "bedrooms_estimated": true,
-   "postcode": "1031",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1610,
-   "first_seen": "2026-12-09",
-   "failed_checks": 0,
-   "type_source": "Appartement | Appartement Ceramiquelaan 565 Amsterdam Te Huur | vb&t Verhuurmakelaars | Ceramiquelaan 565 | Appartement Soort bouw Bestaande bouw Bouwjaa",
-   "service_costs": 85,
-   "home_key": "rent:1031:ceramiquelaan565",
-   "tab": "rent",
-   "type": "Apartment",
-   "price": 1695,
-   "area": "Noord",
-   "neighbourhood": "Overhoeks / Van der Pek / Buiksloterham",
-   "favourite": false,
-   "rental_period": "Minimum 12 months",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Registration: ask",
-    "Bedrooms worked out from rooms",
-    "Includes €85 service costs"
-   ]
-  },
-  {
-   "source": "VB&T",
-   "kind": "rent",
    "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-hammarbystraat-158",
    "address": "Hammarbystraat 158, Amsterdam",
    "city": "Amsterdam",
@@ -1610,8 +1574,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-29T19:59:33Z",
+ "last_attempt": "2026-12-29T23:33:04Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-29T19:59:33Z"
+ "updated": "2026-12-29T23:33:04Z"
 }
