@@ -52,15 +52,15 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 264,
-   "shown": 9,
+   "found": 269,
+   "shown": 11,
    "note": ""
   },
   {
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 139,
+   "found": 137,
    "shown": 9,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 36,
+   "found": 35,
    "shown": 10,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 23,
+   "found": 21,
    "shown": 9,
    "note": ""
   },
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 112,
+   "found": 113,
    "shown": 0,
    "note": ""
   },
@@ -224,6 +224,78 @@
   }
  ],
  "listings": [
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1014ag-4-e6-molenwerf-ppl-216-6b6689b9bc2efe6ddf68d2cc91e619a1/",
+   "address": "Molenwerf + PPL 216 4 E6 1014AG Amsterdam",
+   "city": "Amsterdam",
+   "m2": 61,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1014",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1795,
+   "first_seen": "2026-12-30",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Molenwerf + ppl 216 4 e6, amsterdam | Te huur: Molenwerf + PPL 216 4 E6",
+   "service_costs": 120,
+   "home_key": "rent:1014:molenwerfppl2164e6",
+   "tab": "rent_stretch",
+   "type": "Apartment",
+   "price": 1915,
+   "area": "Sloterdijk",
+   "neighbourhood": "Sloterdijk",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €120 service costs"
+   ]
+  },
+  {
+   "source": "ikwilhuren.nu (MVGM)",
+   "kind": "rent",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1043ch-282-heathrowstraat-6e98686432eea0f7aba3edb1ae9e77db/",
+   "address": "Heathrowstraat 282 1043CH Amsterdam",
+   "city": "Amsterdam",
+   "m2": 65,
+   "bedrooms": 2,
+   "bedrooms_estimated": false,
+   "postcode": "1043",
+   "posted": null,
+   "title": "",
+   "type_text": "Appartement",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 1714,
+   "first_seen": "2026-12-30",
+   "failed_checks": 0,
+   "type_source": "Appartement | MVGM - Te huur: Heathrowstraat 282, amsterdam | Te huur: Heathrowstraat 282",
+   "service_costs": 85,
+   "home_key": "rent:1043:heathrowstraat282",
+   "tab": "rent",
+   "type": "Apartment",
+   "price": 1799,
+   "area": "Sloterdijk",
+   "neighbourhood": "Sloterdijk / Teleport",
+   "favourite": false,
+   "rental_period": "Not stated",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": [
+    "Check rental period",
+    "Registration: ask",
+    "Includes €85 service costs"
+   ]
+  },
   {
    "source": "JLG Real Estate",
    "kind": "buy",
@@ -1570,8 +1642,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-30T14:19:07Z",
+ "last_attempt": "2026-12-30T19:34:31Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-30T14:19:07Z"
+ "updated": "2026-12-30T19:34:31Z"
 }
