@@ -52,15 +52,15 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 270,
-   "shown": 10,
+   "found": 264,
+   "shown": 9,
    "note": ""
   },
   {
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 140,
+   "found": 139,
    "shown": 9,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 38,
+   "found": 36,
    "shown": 10,
    "note": ""
   },
@@ -76,7 +76,7 @@
    "name": "NMG Wonen",
    "ok": true,
    "state": "ok",
-   "found": 21,
+   "found": 23,
    "shown": 9,
    "note": ""
   },
@@ -116,8 +116,8 @@
    "name": "JLG Real Estate",
    "ok": true,
    "state": "ok",
-   "found": 40,
-   "shown": 0,
+   "found": 46,
+   "shown": 1,
    "note": ""
   },
   {
@@ -132,7 +132,7 @@
    "name": "Kamernet",
    "ok": true,
    "state": "ok",
-   "found": 111,
+   "found": 112,
    "shown": 0,
    "note": ""
   },
@@ -225,6 +225,38 @@
  ],
  "listings": [
   {
+   "source": "JLG Real Estate",
+   "kind": "buy",
+   "url": "https://jlgrealestate.com/woningen/koop/amsterdam/nieuwe-kerkstraat-30h/",
+   "address": "nieuwe-kerkstraat-30h, Amsterdam",
+   "city": "Amsterdam",
+   "m2": 82,
+   "bedrooms": 1,
+   "bedrooms_estimated": false,
+   "postcode": "1018",
+   "posted": null,
+   "title": "",
+   "type_text": "",
+   "start_date": null,
+   "end_date": null,
+   "base_price": 140,
+   "first_seen": "2026-12-30",
+   "failed_checks": 0,
+   "type_source": "Woning te koop Amsterdam Nieuwe Kerkstraat 30H | JLG Real Estate | NVM Makelaar | Nieuwe Kerkstraat 30H | Appartement Soort appartement Benedenwoning B",
+   "service_costs": 0,
+   "home_key": "buy:1018:nieuwekerkstraat30h",
+   "tab": "buy",
+   "type": "Apartment",
+   "price": 140,
+   "area": "Oost",
+   "neighbourhood": "Plantage / Oostelijke Eilanden",
+   "favourite": false,
+   "rental_period": "",
+   "fixed_term_months": null,
+   "registration": "not stated",
+   "tags": []
+  },
+  {
    "source": "ikwilhuren.nu (MVGM)",
    "kind": "rent",
    "url": "https://ikwilhuren.nu/object/amsterdam-1022la-319-elzenhagensingel-caeaa72ccee659217dcb96e30206401e/",
@@ -258,42 +290,6 @@
     "Check rental period",
     "Registration: ask",
     "Includes €55 service costs"
-   ]
-  },
-  {
-   "source": "ikwilhuren.nu (MVGM)",
-   "kind": "rent",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1043nz-299-e-radarweg-2f32f6f76e7d4ea989a7026d37f39aa9/",
-   "address": "Radarweg 299 E 1043NZ Amsterdam",
-   "city": "Amsterdam",
-   "m2": 68,
-   "bedrooms": 1,
-   "bedrooms_estimated": false,
-   "postcode": "1043",
-   "posted": null,
-   "title": "",
-   "type_text": "Appartement",
-   "start_date": null,
-   "end_date": null,
-   "base_price": 1835,
-   "first_seen": "2026-12-29",
-   "failed_checks": 0,
-   "type_source": "Appartement | MVGM - Te huur: Radarweg 299 e, amsterdam | Te huur: Radarweg 299 E",
-   "service_costs": 80,
-   "home_key": "rent:1043:radarweg299e",
-   "tab": "rent_stretch",
-   "type": "Apartment",
-   "price": 1915,
-   "area": "Sloterdijk",
-   "neighbourhood": "Sloterdijk / Teleport",
-   "favourite": false,
-   "rental_period": "Not stated",
-   "fixed_term_months": null,
-   "registration": "not stated",
-   "tags": [
-    "Check rental period",
-    "Registration: ask",
-    "Includes €80 service costs"
    ]
   },
   {
@@ -1574,8 +1570,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-29T23:33:04Z",
+ "last_attempt": "2026-12-30T14:19:07Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-29T23:33:04Z"
+ "updated": "2026-12-30T14:19:07Z"
 }
