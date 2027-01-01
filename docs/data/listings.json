@@ -52,7 +52,7 @@
    "name": "ikwilhuren.nu (MVGM)",
    "ok": true,
    "state": "ok",
-   "found": 267,
+   "found": 264,
    "shown": 11,
    "note": ""
   },
@@ -60,7 +60,7 @@
    "name": "Van der Linden",
    "ok": true,
    "state": "ok",
-   "found": 134,
+   "found": 133,
    "shown": 9,
    "note": ""
   },
@@ -68,7 +68,7 @@
    "name": "VB&T",
    "ok": true,
    "state": "ok",
-   "found": 35,
+   "found": 34,
    "shown": 9,
    "note": ""
   },
@@ -1606,8 +1606,8 @@
    ]
   }
  ],
- "last_attempt": "2026-12-31T23:32:48Z",
+ "last_attempt": "2027-01-01T14:57:18Z",
  "last_attempt_ok": true,
  "last_attempt_note": "11 of 12 sources worked. Failed: Heimstaden. 4 email-alert sources are not set up yet.",
- "updated": "2026-12-31T23:32:48Z"
+ "updated": "2027-01-01T14:57:18Z"
 }
